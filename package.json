@@ -8,7 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "preact": "^10.26.0"
+    "preact": "^11.2.0"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",
